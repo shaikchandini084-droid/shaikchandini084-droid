@@ -52,6 +52,7 @@
 📌 Project Overview
 
 This project analyzes hotel reviews using Machine Learning to predict business performance and customer satisfaction.
+Project link: https://github.com/shaikchandini084-droid/HotelReviewAnalysis 
 
 🎯 Objectives
 Analyze customer sentiments from reviews
